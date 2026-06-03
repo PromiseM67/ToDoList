@@ -1,0 +1,30 @@
+
+
+.user-task{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 2px rgba(0,0,0,0.04);
+
+}
+
+.user-task-container{
+    margin: 20px;
+    
+}
+
+.delete-button{
+    padding: 10px;
+    border: none;
+    font-size: 14px;
+
+}
+
+.delete-button:hover{
+    background-color: #fe8888;
+    transition: background-color 0.3s ease-in;
+}

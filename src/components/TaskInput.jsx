@@ -1,5 +1,7 @@
 import {  } from "react"
 import App from "../App"
+import "./TaskInput.css"
+
 function TaskInput({input, setInput,userTask, addTask, isCompleted}){
 
     
@@ -40,17 +42,19 @@ function TaskInput({input, setInput,userTask, addTask, isCompleted}){
 
 
     return (
-        <>
+        <div className="task-input-container">
+            <button className="add-to-list-button" onClick={addToList} >+</button>  
             <input
+            className="task-input"
             type="text"
-            placeholder="Insert new task"
+            placeholder="Add a new task"
             value={input} // the input that is set by set input will the value in the input bar            
             onChange = {saveInputText}
             onKeyDown={handleKeyDown}
             
             />
-            <button onClick={addToList} >Add</button>    
-        </>
+              
+        </div>
     )
 }
 export default TaskInput

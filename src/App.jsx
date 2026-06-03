@@ -37,25 +37,26 @@ function deleteTask(id){
 }
 
   return (
-    <>
+    <div className='app-container'>
 
-    
-      <TaskInput
-        input={input}
-        setInput={setInput}
-        addTask = {setUserTask}
-        userTask = {userTask}
-
-      />
+      <h2>To Do List</h2>
+      Focus on one thing at a time
       <UserTasks
         userTask = {userTask}
         deleteTask= {deleteTask} // pass it down to the child components
         toggleComplete={toggleComplete}
 
       />
+      <TaskInput
+      input={input}
+      setInput={setInput}
+      addTask = {setUserTask}
+      userTask = {userTask}
+
+    />
 
 
-    </>
+    </div>
   )
 }
 

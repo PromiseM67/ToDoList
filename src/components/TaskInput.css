@@ -1,0 +1,39 @@
+
+
+.task-input-container{
+    position: fixed;
+    display: flex;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 700px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 2px rgba(0,0,0,0.04)
+    
+
+}
+
+.task-input{
+    margin: 7px;
+    padding: 7px;
+
+    border-width: 2px;
+    border: none;
+    width: 100%;
+}
+.task-input:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+
+.add-to-list-button{
+    background-color:#3B82F6 ;
+    color: white;
+    padding: 5px 15px;
+    margin: 10px;
+    border-radius: 14px;
+}
+
